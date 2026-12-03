@@ -366,13 +366,25 @@
     "file": "Lestnitsa_pristavnaya_dlya_3-yarusnoy_krovati_tip_5.json"
   },
   {
+    "file": "Lyulka_ot_nabora_Anyuta.json"
+  },
+  {
+    "file": "Nabor_igrovoy_mebeli_Anyuta.json"
+  },
+  {
     "file": "Nabor_mebeli_Polyanka.json"
+  },
+  {
+    "file": "Pelenalnik_ot_nabora_Anyuta.json"
   },
   {
     "file": "Polotenechnitsa_figurnaya_1_fanera_5_yacheek.json"
   },
   {
     "file": "Shkaf_4-sektsionnyy_s_figurnymi_dverkami_na_metallokarkase.json"
+  },
+  {
+    "file": "Shkaf_dlya_belya_ot_nabora_Anyuta.json"
   },
   {
     "file": "Stellazh_dlya_konstruktora.json"
@@ -385,6 +397,9 @@
   },
   {
     "file": "Stol_Kvadrat_na_metallokarkase.json"
+  },
+  {
+    "file": "Tryumo_Feya.json"
   },
   {
     "file": "Verstak_stolyarnyy_na_metallokarkase_s_korobom.json"
