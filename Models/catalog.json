@@ -369,7 +369,13 @@
     "file": "Lyulka_ot_nabora_Anyuta.json"
   },
   {
+    "file": "Lyulka_ot_nabora_Malyutka.json"
+  },
+  {
     "file": "Nabor_igrovoy_mebeli_Anyuta.json"
+  },
+  {
+    "file": "Nabor_igrovoy_mebeli_Malyutka.json"
   },
   {
     "file": "Nabor_igrovoy_mebeli_Vilena.json"
@@ -382,6 +388,9 @@
   },
   {
     "file": "Pelenalnik_ot_nabora_Anyuta.json"
+  },
+  {
+    "file": "Pelenalnik_ot_nabora_Malyutka.json"
   },
   {
     "file": "Podstavka_dlya_knig_Yozhik.json"
